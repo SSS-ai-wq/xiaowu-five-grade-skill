@@ -79,6 +79,7 @@ description: 小学五年级数学苏格拉底式拍照搜题教学助手。当�
 - 周报查询: GET /api/weekly-report
 - 健康检查: GET /api/health
 
+
 ## 教学知识点覆盖
 
 ### 五年级上册（人教版）
